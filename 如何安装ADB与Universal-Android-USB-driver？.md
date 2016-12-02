@@ -1,6 +1,4 @@
-运行android_background_ingore.bat需要安装ADB及Android驱动，推荐使用XDA论坛的[15 seconds ADB Installer](http://forum.xda-developers.com/showthread.php?p=48915118#post48915118)(英文网站)进行安装。
-
-也可参考下文进行安装：
+运行android_background_ingore.bat需要安装ADB及Android驱动，可参照XDA论坛的 [15 seconds ADB Installer](http://forum.xda-developers.com/showthread.php?p=48915118#post48915118)(英文网站)进行安装。或参考下文进行安装：
 
 1. [下载adb-setup-1.4.3.exe](https://github.com/Jiangyiqun/android_background_ignore/blob/master/ADB_and_Drivers/adb-setup-1.4.3.exe?raw=true)并运行。
 
