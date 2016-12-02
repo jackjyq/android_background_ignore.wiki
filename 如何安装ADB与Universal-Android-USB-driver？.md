@@ -1,0 +1,1 @@
+推荐使用XDA论坛的[15 seconds ADB Installer](http://forum.xda-developers.com/showthread.php?p=48915118#post48915118)
